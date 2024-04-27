@@ -3,5 +3,8 @@ Para rodar o projeto, é necessário estar na branch V2, e ter o python 3.12 par
 
 ![image](https://github.com/MLRG-CEFET-RJ/precomedio/assets/60118286/1b5d479b-a74f-4f23-9599-9a50f57a8dc2)
 
+![Imagem do WhatsApp de 2024-04-14 à(s) 13 33 53_a39235e4](https://github.com/MLRG-CEFET-RJ/precomedio/assets/54674300/586d1116-66dc-4f6c-9e26-c1ab272c7678)
+
+
 # Manual do usuário
 Pra o usuário, a ferramenta será de busca de preço médio de produtos. O usuário ira ter um perfil, onde poderá favorita suas lojas e produtos.
