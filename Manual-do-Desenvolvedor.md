@@ -1,0 +1,7 @@
+# Ambiente de desenvolvimento
+Para rodar o projeto, é necessário estar na branch V2, e ter o python 3.12 para funcionar. A aplicação possui um arquivo chamado requirements.txt que se encontra dentro da pasta precoMedioApi, este arquivo possui todas as bibliotecas pendentes para rodar o projeto, usando o comando **pip install -r requirements.txt** você baixa todas as dependências necessarias. Para fazer as requisições é recomendado o uso do postman ou insomnia para fazer as requisições. Para o banco de dados, é necessario instalar o sqlLite pois o Django tem suporte integrado para o uso do SQL, para isso é necessário rodar o comando **python3 manage.py makemigrations PrecoMedioApp**, assim as tabelas irão ser criadas no SQL.
+
+![image](https://github.com/MLRG-CEFET-RJ/precomedio/assets/60118286/1b5d479b-a74f-4f23-9599-9a50f57a8dc2)
+
+# Manual do usuário
+Pra o usuário, a ferramenta será de busca de preço médio de produtos. O usuário ira ter um perfil, onde poderá favorita suas lojas e produtos.
